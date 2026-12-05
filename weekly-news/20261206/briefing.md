@@ -21,6 +21,108 @@
 
 - 방향: 앞으로 항공우주·방산 기업은 글로벌 AI 인력 유출과 기술 변화에 대응해 한국항공대 사례처럼 학과 경계를 허문 융합형 R&D 인재를 선제적으로 채용하고 지역 대학 연계 산학 협력 교육을 강화해야 할 것으로 보입니다. 아울러 강원랜드 판결과 원청 사용자성 인정 선례에 대비해 채용형 인턴십과 외주 인력 관리 등 HR 운영 프로세스 전반의 법적·윤리적 위험 요소를 재점검하는 체계 조성이 시급할 것으로 보입니다.
 
+## 주요 뉴스
+
+### ⭐ 1. [강원랜드 채용형 인턴 구두 통보 부당해고 판결](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HaHU2MF9sLXV4dTAweXFvZ245UVZBVzZwYXA2YkVjZGpMYnJzQ3NSaEpKQmJjdGozcFpzeU91OEFXRHJkay03Q254bw?oc=5)
+
+출처: MBC 강원영동
+
+- 핵심 내용: 강원랜드가 채용형 인턴에게 계약 종료를 구두로 통보한 조치가 부당해고로 판결되었습니다.
+- 추진 배경: 강원랜드는 인턴 계약 종료 과정에서 서면 문서 전달 없이 구두로만 관련 내용을 전달했습니다.
+- 시사점: 인턴 근로자 계약 종료 시에도 구두 통보는 불법이며 적법한 서면 통지 절차를 준수해야 합니다.
+
+![인포그래픽](../../infographics/20261130_cb464a3ace.png)
+
+### ⭐ 2. [정년연장 등 3대 노동 난제 패키지 타협 필요](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCdWtOa0xVcV80NmVSNG9fWGlkUWVRN0RCWDFYejd6RWFaZGV3UEFuNmZqZW11TWRFNDBIeVl3UUw4bzM2OUxRWGdnMFFjWFNrZmE4UC1fZG0?oc=5)
+
+출처: 국민일보
+
+- 핵심 내용: 정년연장을 비롯한 주요 노동 난제를 개별이 아닌 패키지로 묶어 대타협을 추진해야 합니다.
+- 추진 배경: 복잡하게 얽힌 노동 문제를 해결하기 위해 통합적 대타협 시도가 필요하다는 의견이 제기되었습니다.
+- 시사점: 핵심 노동 이슈를 함께 묶어 접근함으로써 사회적 합의를 효율적으로 끌어낼 수 있습니다.
+
+![인포그래픽](../../infographics/20261130_625abc6f87.png)
+
+### ⭐ 3. [민주당 정년 연장 추진에 노동·경영계 동시 반발](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zeGFKbkVEdW5rWU5yZUF6RWlCbmlUSmRzYjlocjFJNGUwbDZiVm9LMGFOdWoxOW9SQWx0c2l2cnh3c1pYWk4tbTRTc0Zaa2VZNUdMNg?oc=5)
+
+출처: 매일경제
+
+- 핵심 내용: 민주당이 정년 연장에 대한 최후통첩을 전달했으나 노동계와 경영계가 모두 반대하고 있습니다.
+- 추진 배경: 민주당은 정년 연장 안건을 주요 과제로 설정하고 강하게 추진하고 있습니다.
+- 시사점: 노사 양측이 동시에 반발하고 있어 정년 연장 관련 입법 과정에서 큰 진통이 예상됩니다.
+
+![인포그래픽](../../infographics/20261201_6dbdceb046.png)
+
+### ⭐ 4. [인천 지역 100% 채용으로 MZ 기관사 이탈 방지](https://news.google.com/rss/articles/CBMicEFVX3lxTFAtcmhpbXRsekctbGVaSXJRUGhpanJyMlNKdlJZemMzWG5QR01oUzFHaER0ZV9NMzRtclgtRnc1MEczR0NqWkgwYnhJWHJuWDJpRTJURG1tX1NpWUI2a3VFY1NJRFRYX2JUOTBhdFcyY2M?oc=5)
+
+출처: 인천일보
+
+- 핵심 내용: 인천 지역에서 인력을 100% 채용하여 MZ세대 기관사의 이탈을 예방하고자 합니다. 지역 맞춤형 채용을 통해 운전 인력을 안정적으로 확보합니다.
+- 추진 배경: 청년층 기관사의 유출 문제를 해결하고 장기 근무를 유도하기 위해 추진되었습니다. 거주지 중심의 채용으로 근무 만족도를 높입니다.
+- 시사점: 지역 맞춤형 채용이 청년 인재의 정착과 조직 안정성에 긍정적 영향이 될 수 있습니다. 인력 유출 예방을 위한 전략적 채용 모델을 제시합니다.
+
+![인포그래픽](../../infographics/20261201_712706677b.png)
+
+### ⭐ 5. [미국 방산기업 쉴드의 한국 자율비행 및 소버린 AI 협력](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xd3Nfa2otM2M2UUY5cDBRNExFQTN2YVdTUzNiZThNZ1UyVUliR2d3T0NlRUxtUWJSRjlqUWhIQVhvV0t6Q2pPRzlLWjBiTHJ3djZ2Um5zZnpDQmRQOGRMMNIBYEFVX3lxTE5xd3Nfa2otM2M2UUY5cDBRNExFQTN2YVdTUzNiZThNZ1UyVUliR2d3T0NlRUxtUWJSRjlqUWhIQVhvV0t6Q2pPRzlLWjBiTHJ3djZ2Um5zZnpDQmRQOGRMMA?oc=5)
+
+출처: 연합뉴스
+
+- 핵심 내용: 미국 방산기업 쉴드가 한국과 자율비행 분야에서 협력하고 소버린 AI 구축을 지원하기로 했습니다.
+- 추진 배경: 한국과의 파트너십을 통해 자율비행 및 인공지능 분야의 기술 협력을 강화하고자 합니다.
+- 시사점: 방위산업 분야에서 첨단 자율비행과 소버린 AI 관련 협력이 더욱 확대될 것으로 기대됩니다.
+
+![인포그래픽](../../infographics/20261201_ddf120e9e4.png)
+
+### ⭐ 6. [수자원위성 차중 5호 설계 마무리 단계 진입](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZX3VkN2pVX0trd2JlZm5IbThIeDgzbGdMMEVmTEk4dVFmN0hMN2pKTmlabGhCaUdTd1BiZmprblFuRF9pQVpnTk41NHlsMnpZaEQyU2g3cmhlNzBJZk5hOdIBeEFVX3lxTFBBMC1fY3NWVHJFdnYwOHRhT1NYcUpBRnllbUVPRW9CekxQZnZlOTFKWGRUOS1jUFF3bHU4WmhuVHFWa1VsTG1KdkxZby1JYVNneU5sei10cldxazdiM19kRktzNm1rZGVzSjVBS0VUTG1MSnFWTGloTQ?oc=5)
+
+출처: 뉴시스
+
+- 핵심 내용: 한국의 수자원위성 차세대중형위성 5호가 설계 마무리 단계에 돌입했습니다. 비와 구름을 뚫고 홍수와 가뭄을 감시하는 임무를 수행합니다.
+- 추진 배경: 기후변화로 인한 홍수 및 가뭄 피해에 선제적으로 대응하기 위해 수자원 전용 위성 개발이 추진되었습니다.
+- 시사점: 독자적인 위성 관측 기술을 확보하여 국가 재난 대응 및 수자원 관리 역량이 대폭 강화될 것으로 기대됩니다.
+
+![인포그래픽](../../infographics/20261201_0f9e4a565e.png)
+
+### ⭐ 7. [KAI 수리온 해외 진출과 안전성 검증 과제](https://news.google.com/rss/articles/CBMieEFVX3lxTE1IS1E4SW8wb3B5LWtXOXAxaEpwWjNJMWRUT0FTOUk4VlVLZFAxYllnVHF0ZTFJQnd2UE9nMVQ1cE1RU2Rfa0xleFVGLWI5VGpuelFlbjhrZTh4Tkw0ZmFkRTBCUGFLYWRSMkNlVS0yZkpVMG8tLTN5ZtIBeEFVX3lxTE1IS1E4SW8wb3B5LWtXOXAxaEpwWjNJMWRUT0FTOUk4VlVLZFAxYllnVHF0ZTFJQnd2UE9nMVQ1cE1RU2Rfa0xleFVGLWI5VGpuelFlbjhrZTh4Tkw0ZmFkRTBCUGFLYWRSMkNlVS0yZkpVMG8tLTN5Zg?oc=5)
+
+출처: 뉴시스
+
+- 핵심 내용: 한국항공우주산업의 수리온 헬기가 해외 시장 진출을 추진하고 있으나 반복되는 부품 문제로 안전성 시험대에 올랐습니다.
+- 추진 배경: 국산 헬기의 해외 진출 범위를 넓히는 과정에서 부품 결함 관련 이슈가 지속해서 제기되었습니다.
+- 시사점: 해외 시장에서 경쟁력을 확보하기 위해서는 철저한 부품 품질 관리와 신뢰성 확보가 철저히 이루어져야 합니다.
+
+![인포그래픽](../../infographics/20261204_abeb41e58a.png)
+
+### ⭐ 8. [65세 정년 연장 중재안 발의 및 2037년까지 단계적 추진](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KVHZ4TFpaa016cjdkeWZ3c01kT0VSV01fMFNhWW13bUphTDV1RVA2MGl6Y1lod3c0N1lEZmpuTWVnekdZRGFIS1FDUWJQNXVHd0VOMw?oc=5)
+
+출처: JTBC
+
+- 핵심 내용: 정년을 65세로 연장하는 중재안이 오늘 발의되었습니다. 정년 연장은 2037년까지 단계적으로 추진될 예정입니다.
+- 추진 배경: 65세 정년 연장을 골자로 하는 중재안이 마련되어 금일 발의되었습니다.
+- 시사점: 2037년까지 단계적으로 정년 연장이 추진됨에 따라 노동 환경 변화가 예상됩니다.
+
+![인포그래픽](../../infographics/20261204_6afa14b076.png)
+
+### ⭐ 9. [하청 노동자 임금 결정한 원청의 사용자성 인정](https://news.google.com/rss/articles/CBMibkFVX3lxTE1lZk1JaXZJQjhDcHBSaWFFZkJXaGNiWkY1T0JIY3VnRFZKeVNfQThjY1JkM21PQVJnNmpNNXRkRk5BQ19PUWEzRVJyRjBWYTNsNG1wY0FSdktRWjJxYlh4Ri1IT2Vnb1o5ZFlOYlNR0gFyQVVfeXFMTWtwWDRmWlVKa3NzcDRyc1hhdDFZOGxaQ18tRTdnUmUyWXVJdkF1UVJrWlZ4akFCWFBpTjdYLXVzYWdfYVFCWlRJeXNVR0N0VHBsd1Y0Rk5EalFUM0NIZ1FrWTNaQTRkeXpBRkplZ1BiNkVR?oc=5)
+
+출처: 법률신문
+
+- 핵심 내용: 원청 기업이 하청 노동자의 임금을 직접 결정한 사례에서 원청의 사용자성이 인정되었습니다.
+- 추진 배경: 법률신문 보도에 따르면 원청이 하청 노동자의 임금 결정에 직접 관여한 사실이 확인되었습니다.
+- 시사점: 원청 기업이 하청 노동자의 근로 조건에 실질적인 영향력을 행사할 경우 법적 책임을 질 수 있습니다.
+
+![인포그래픽](../../infographics/20261204_cc7093d621.png)
+
+### ⭐ 10. [포스코 임금교섭 타결… 기본임금 2.6% 인상안 가결](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KbklDSGZqLXV4TWE0SVpmd0JQTlhvZFNYeUZWczljX3F1T3BLX3poWDg4eHM2NEVTbEpTS05fMVktRDA4eW9pOGU2aTRYWHV3SnBEZ29sNjVlRlZVRnZMQnpxNWdwbjg?oc=5)
+
+출처: 자본시장뉴스
+
+- 핵심 내용: 포스코의 임금교섭이 기본임금 2.6% 인상안을 포함하여 최종 타결되었습니다.
+- 추진 배경: 노사 협상을 통해 마련된 임금 인상안이 조합원 투표에 부쳐졌습니다.
+- 시사점: 65%의 찬성표를 얻어 가결됨에 따라 포스코의 임금 협상이 안정적으로 마무리되었습니다.
+
+![인포그래픽](../../infographics/20261204_38aca37e56.png)
+
 ## 이번 주 수집 기사 전체
 
 - [직무교육부터 기업 인턴십까지 6개월 완주…인천 청년도약기지 4기 수료식](https://news.google.com/rss/articles/CBMiZEFVX3lxTE81TlNzNkI2LUFCLU1Qenh0TGhMSnNObnJHU014SVo2Q1J0b3B6UE00Z2RkVEZCcmNZajh6bXBsYWhCd2FVMGxUWjhYQ1lDb1VpODNieUlPQ3EwT20xb3Q5eG1QZjY?oc=5) — 중도일보 · 인재관리
